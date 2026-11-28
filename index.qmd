@@ -9,22 +9,6 @@ The project aims to make the causes and consequences of the catastrophic populat
 
 The reconstruction relies on historical sources with varying coverage and reliability. Population estimates, territorial assignments and historical events are linked to their sources, uncertainties are documented, and corrections are welcome. The database is intended as a scholarly research resource, not a definitive account of Native peoples' histories or territories.
 
-[Estimated Native Population from contact to 1900]{.natmap-heading}
-
-::: {.column-screen .natmap}
-```{=html}
-<figure class="natmap-figure">
-  <a class="natmap-wide" href="images/natpophist_contact_1900.png" title="Open the full-resolution map">
-    <img src="images/natpophist_contact_1900.png" width="3200" height="1600" alt="Two maps of the contiguous United States on one color scale, showing estimated Native population per square mile. At contact, about 1.3 million Native people lived across the whole area, most densely along the Pacific coast, in the Southwest, the lower Mississippi valley, Florida and the Atlantic coast. In 1900, about 270,000 people lived mostly on reservations in the West and northern Plains and in Indian Territory.">
-  </a>
-  <a class="natmap-narrow" href="images/natpophist_contact_1900_stacked.png" title="Open the full-resolution map">
-    <img src="images/natpophist_contact_1900_stacked.png" width="1400" height="2260" alt="Two maps of the contiguous United States on one color scale, showing estimated Native population per square mile. At contact, about 1.3 million Native people lived across the whole area, most densely along the Pacific coast, in the Southwest, the lower Mississippi valley, Florida and the Atlantic coast. In 1900, about 270,000 people lived mostly on reservations in the West and northern Plains and in Indian Territory.">
-  </a>
-  <p class="natmap-open"><a class="natmap-wide" href="images/natpophist_contact_1900.png">Open the full-resolution map</a><a class="natmap-narrow" href="images/natpophist_contact_1900_stacked.png">Open the full-resolution map</a></p>
-</figure>
-```
-:::
-
 [Native peoples and their homelands]{.natmap-heading}
 
 ::: {.column-screen .natmap}
@@ -53,6 +37,22 @@ The reconstruction relies on historical sources with varying coverage and reliab
     <img src="images/natpophist_decline_timing_stacked.png" width="1400" height="2960" alt="Seven small line charts and a map. The charts show the population of seven peoples relative to their contact-era estimate: the Massachusett and Powhatan fell below half in the early 1600s, the Mandan and Chumash in the late 1700s; the Apache declined without falling below half, the Cherokee declined and recovered, and the Navajo grew. The map shows when each people's population first fell below half: before 1650 across much of the Southeast, the Atlantic coast, New York and eastern Texas; between 1650 and 1800 around the Great Lakes, in the Ohio valley and on the northern Plains; after 1800 in California, on the Plateau and on the central Plains; and not by 1900 in much of the Great Basin, the upper Great Lakes and parts of the Southwest.">
   </a>
   <p class="natmap-open"><a class="natmap-wide" href="images/natpophist_decline_timing.png">Open the full-resolution figure</a><a class="natmap-narrow" href="images/natpophist_decline_timing_stacked.png">Open the full-resolution figure</a></p>
+</figure>
+```
+:::
+
+[Estimated Native Population from contact to 1900]{.natmap-heading}
+
+::: {.column-screen .natmap}
+```{=html}
+<figure class="natmap-figure">
+  <a class="natmap-wide" href="images/natpophist_contact_1900.png" title="Open the full-resolution map">
+    <img src="images/natpophist_contact_1900.png" width="3200" height="1600" alt="Two maps of the contiguous United States on one color scale, showing estimated Native population per square mile. At contact, about 1.3 million Native people lived across the whole area, most densely along the Pacific coast, in the Southwest, the lower Mississippi valley, Florida and the Atlantic coast. In 1900, about 270,000 people lived mostly on reservations in the West and northern Plains and in Indian Territory.">
+  </a>
+  <a class="natmap-narrow" href="images/natpophist_contact_1900_stacked.png" title="Open the full-resolution map">
+    <img src="images/natpophist_contact_1900_stacked.png" width="1400" height="2260" alt="Two maps of the contiguous United States on one color scale, showing estimated Native population per square mile. At contact, about 1.3 million Native people lived across the whole area, most densely along the Pacific coast, in the Southwest, the lower Mississippi valley, Florida and the Atlantic coast. In 1900, about 270,000 people lived mostly on reservations in the West and northern Plains and in Indian Territory.">
+  </a>
+  <p class="natmap-open"><a class="natmap-wide" href="images/natpophist_contact_1900.png">Open the full-resolution map</a><a class="natmap-narrow" href="images/natpophist_contact_1900_stacked.png">Open the full-resolution map</a></p>
 </figure>
 ```
 :::
