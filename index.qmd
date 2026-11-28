@@ -25,4 +25,36 @@ The reconstruction relies on historical sources with varying coverage and reliab
 ```
 :::
 
+[Native peoples and their homelands]{.natmap-heading}
+
+::: {.column-screen .natmap}
+```{=html}
+<figure class="natmap-figure">
+  <a class="natmap-wide" href="images/natpophist_homelands.png" title="Open the full-resolution map">
+    <img src="images/natpophist_homelands.png" width="3200" height="2240" alt="Map of the contiguous United States showing the homelands of the 261 Native peoples in the population reconstruction, colored by eight culture areas: Northeast, Southeast, Plains, Southwest, Great Basin, California, Plateau and Northwest Coast. Many small homelands lie along the Pacific coast and in the Southwest; dashed outlines on the Plains and in the Southeast mark land held by peoples who arrived or formed after contact, such as the Comanche, Kiowa, Cheyenne, Arapaho and Lakota.">
+  </a>
+  <a class="natmap-narrow" href="images/natpophist_homelands_stacked.png" title="Open the full-resolution map">
+    <img src="images/natpophist_homelands_stacked.png" width="1400" height="1530" alt="Map of the contiguous United States showing the homelands of the 261 Native peoples in the population reconstruction, colored by eight culture areas: Northeast, Southeast, Plains, Southwest, Great Basin, California, Plateau and Northwest Coast. Many small homelands lie along the Pacific coast and in the Southwest; dashed outlines on the Plains and in the Southeast mark land held by peoples who arrived or formed after contact, such as the Comanche, Kiowa, Cheyenne, Arapaho and Lakota.">
+  </a>
+  <p class="natmap-open"><a class="natmap-wide" href="images/natpophist_homelands.png">Open the full-resolution map</a><a class="natmap-narrow" href="images/natpophist_homelands_stacked.png">Open the full-resolution map</a></p>
+</figure>
+```
+:::
+
+[When populations fell below half]{.natmap-heading}
+
+::: {.column-screen .natmap}
+```{=html}
+<figure class="natmap-figure">
+  <a class="natmap-wide" href="images/natpophist_decline_timing.png" title="Open the full-resolution figure">
+    <img src="images/natpophist_decline_timing.png" width="3200" height="1800" alt="Seven small line charts and a map. The charts show the population of seven peoples relative to their contact-era estimate: the Massachusett and Powhatan fell below half in the early 1600s, the Mandan and Chumash in the late 1700s; the Apache declined without falling below half, the Cherokee declined and recovered, and the Navajo grew. The map shows when each people's population first fell below half: before 1650 across much of the Southeast, the Atlantic coast, New York and eastern Texas; between 1650 and 1800 around the Great Lakes, in the Ohio valley and on the northern Plains; after 1800 in California, on the Plateau and on the central Plains; and not by 1900 in much of the Great Basin, the upper Great Lakes and parts of the Southwest.">
+  </a>
+  <a class="natmap-narrow" href="images/natpophist_decline_timing_stacked.png" title="Open the full-resolution figure">
+    <img src="images/natpophist_decline_timing_stacked.png" width="1400" height="2960" alt="Seven small line charts and a map. The charts show the population of seven peoples relative to their contact-era estimate: the Massachusett and Powhatan fell below half in the early 1600s, the Mandan and Chumash in the late 1700s; the Apache declined without falling below half, the Cherokee declined and recovered, and the Navajo grew. The map shows when each people's population first fell below half: before 1650 across much of the Southeast, the Atlantic coast, New York and eastern Texas; between 1650 and 1800 around the Great Lakes, in the Ohio valley and on the northern Plains; after 1800 in California, on the Plateau and on the central Plains; and not by 1900 in much of the Great Basin, the upper Great Lakes and parts of the Southwest.">
+  </a>
+  <p class="natmap-open"><a class="natmap-wide" href="images/natpophist_decline_timing.png">Open the full-resolution figure</a><a class="natmap-narrow" href="images/natpophist_decline_timing_stacked.png">Open the full-resolution figure</a></p>
+</figure>
+```
+:::
+
 The datasets and full documentation are in preparation; the first research release is planned for 2027.
