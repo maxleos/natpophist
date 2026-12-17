@@ -1,0 +1,39 @@
+---
+title: "Privacy Notice"
+search: false
+---
+
+This notice explains which personal data are processed when you visit this website or contact its operator, in accordance with Articles 13 and 21 of the General Data Protection Regulation (GDPR).
+
+## Controller
+
+Prof. Dr. Max Schaub, Universität Hamburg, Allende-Platz 1, 20146 Hamburg, Germany.
+Email: [max.schaub@uni-hamburg.de](mailto:max.schaub@uni-hamburg.de). Further details are given in the [Legal Notice](legal-notice.qmd).
+
+## Hosting and server logs
+
+The website is hosted on GitHub Pages, a service of GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. When you open a page, your browser sends its request, including your IP address, to GitHub's servers. GitHub logs and stores the IP address of every visitor for security purposes, whether or not the visitor has a GitHub account. GitHub processes these data under its own [privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement), which also governs how long they are kept. The operator of this website has no access to these logs and receives no statistics about visitors.
+
+The legal basis is Article 6(1)(f) GDPR: the legitimate interest in delivering the website securely and reliably. GitHub, Inc. is certified under the EU-U.S. Data Privacy Framework, which the European Commission has recognized as providing an adequate level of protection (Article 45 GDPR).
+
+## No cookies, analytics or third-party content
+
+The website sets no cookies and uses no analytics, tracking or social-media services. Fonts, scripts, images and the search index are served from this website itself; your browser loads nothing from other providers.
+
+The site search runs entirely in your browser; search terms are not transmitted. The website software stores a few technical display settings in your browser's local storage (for example, whether reader mode is switched on). These entries stay on your device, contain no identifiers and are not transmitted to anyone (§ 25(2) no. 2 TDDDG).
+
+## Contact by email
+
+If you write to the operator by email, your email address, your message and any other details you provide are processed to answer your enquiry and, where relevant, to discuss a collaboration. The legal basis is Article 6(1)(f) GDPR, and Article 6(1)(b) GDPR where the correspondence concerns an agreement. Emails are handled through the email service of Universität Hamburg. They are deleted when they are no longer needed for the correspondence, unless retention is required by law.
+
+## Links to other websites
+
+The website links to sources held elsewhere, for example in the Internet Archive. If you follow such a link, the privacy policy of the website you visit applies.
+
+## Your rights
+
+You have the right of access (Article 15 GDPR), rectification (Article 16), erasure (Article 17), restriction of processing (Article 18) and data portability (Article 20). Where processing is based on Article 6(1)(f), you may object to it on grounds relating to your particular situation (Article 21). To exercise these rights, write to the email address above.
+
+You also have the right to lodge a complaint with a data protection supervisory authority (Article 77 GDPR). The authority responsible for the operator is the Hamburg Commissioner for Data Protection and Freedom of Information (Der Hamburgische Beauftragte für Datenschutz und Informationsfreiheit), Ludwig-Erhard-Straße 22, 20459 Hamburg, Germany, [datenschutz-hamburg.de](https://datenschutz-hamburg.de/).
+
+*As of December 2026.*

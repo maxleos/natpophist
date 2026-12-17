@@ -3,6 +3,7 @@ project:
   output-dir: _site
   resources:
     - images/
+    - fonts/
 
 website:
   title: "Native Population Histories"
@@ -15,11 +16,11 @@ website:
       - href: sources.qmd
         text: Sources
   page-footer:
-    center: "Native Population Histories (NatPopHist)"
+    center: "Native Population Histories (NatPopHist) &nbsp;·&nbsp; [Legal notice](legal-notice.qmd) &nbsp;·&nbsp; [Privacy](privacy.qmd)"
 
 format:
   html:
-    theme: cosmo
+    theme: [cosmo, theme.scss]
     css: styles.css
     toc: false
     lang: en-US
