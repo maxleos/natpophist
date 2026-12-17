@@ -11,6 +11,10 @@ The project aims to make the causes and consequences of the catastrophic populat
 
 The reconstruction relies on historical sources with varying coverage and reliability. Population estimates, territorial assignments and historical events are linked to their sources, uncertainties are documented, and corrections are welcome. The database is intended as a scholarly research resource, not a definitive account of Native peoples' histories or territories.
 
+The datasets and full documentation are in preparation, with a first research release planned for 2027.
+
+Please feel free to contact me at [max.schaub@uni-hamburg.de](mailto:max.schaub@uni-hamburg.de) if you are interested in developing collaborative research projects using the data.
+
 [Native peoples and their homelands]{.natmap-heading}
 
 ::: {.column-screen .natmap}
@@ -58,7 +62,3 @@ The reconstruction relies on historical sources with varying coverage and reliab
 </figure>
 ```
 :::
-
-The datasets and full documentation are in preparation, with a first research release planned for 2027.
-
-Please feel free to contact me at max.schaub [at] uni-hamburg.de if you are interested in developing collaborative research projects using the data.

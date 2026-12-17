@@ -20,7 +20,7 @@ The legal basis is Article 6(1)(f) GDPR: the legitimate interest in delivering t
 
 The website sets no cookies and uses no analytics, tracking or social-media services. Fonts, scripts, images and the search index are served from this website itself; your browser loads nothing from other providers.
 
-The site search runs entirely in your browser; search terms are not transmitted. The website software stores a few technical display settings in your browser's local storage (for example, whether reader mode is switched on). These entries stay on your device, contain no identifiers and are not transmitted to anyone (§ 25(2) no. 2 TDDDG).
+The site search runs entirely in your browser; search terms are not transmitted. A visit stores nothing in your browser's local storage.
 
 ## Contact by email
 
