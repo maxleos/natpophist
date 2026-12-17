@@ -1,11 +1,13 @@
 ---
-title: "Native Population Histories"
+title: "Native Population Histories (NatPopHist)"
 subtitle: "A historical database of Native peoples, populations and homelands in what is now the contiguous United States, 1500–1900"
+aliases:
+  - about.html
 ---
 
 Native Population Histories (NatPopHist) is a research database of the population histories of Native peoples in what is now the contiguous United States, from European contact to 1900. It brings together population estimates, historical homeland maps, documented epidemic outbreaks and records of violent conflict, drawn from published historical, demographic and ethnographic research.
 
-The project aims to make the causes and consequences of the catastrophic population collapse of Native societies accessible to systematic quantitative analysis in the social sciences. By bringing together demographic, geographical and historical evidence, it provides a basis for studying the scale, timing and causes of population decline, as well as its long-term consequences for political and social development.
+The project aims to make the causes and consequences of the catastrophic population collapse of Native societies accessible to systematic quantitative analysis in the social sciences. The database provides a basis for studying the scale, timing and causes of population decline, as well as its long-term consequences for political and social development.
 
 The reconstruction relies on historical sources with varying coverage and reliability. Population estimates, territorial assignments and historical events are linked to their sources, uncertainties are documented, and corrections are welcome. The database is intended as a scholarly research resource, not a definitive account of Native peoples' histories or territories.
 
@@ -57,4 +59,6 @@ The reconstruction relies on historical sources with varying coverage and reliab
 ```
 :::
 
-The datasets and full documentation are in preparation; the first research release is planned for 2027.
+The datasets and full documentation are in preparation, with a first research release planned for 2027.
+
+Please feel free to contact me at max.schaub [at] uni-hamburg.de if you are interested in developing collaborative research projects using the data.
