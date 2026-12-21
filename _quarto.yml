@@ -6,9 +6,11 @@ project:
   resources:
     - images/
     - fonts/
+    - favicon.ico
 
 website:
   title: "Native Population Histories"
+  favicon: favicon.png
   site-url: "https://natpophist.org"
   description: "A historical database of Native peoples, populations and homelands in what is now the contiguous United States, 1500–1900."
   navbar:
